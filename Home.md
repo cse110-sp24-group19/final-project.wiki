@@ -1,6 +1,6 @@
-CSE 110 Final Project Internal Documentation
+# CSE 110 Final Project Internal Documentation
 
-# Branch Protection Rules on `main`
+## Branch Protection Rules on `main`
 #### Require a pull request before merging
 
 - All commits must be made to a non-protected branch and submitted via a pull request before they can be merged into a branch that matches `main`
